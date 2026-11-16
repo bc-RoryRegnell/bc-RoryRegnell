@@ -1,8 +1,8 @@
 <div align="center">
-  <a href="https://commit-history.com/bc-RoryRegnell">
+  <a href="https://commit-history.com/RoryRegnell">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://commit-history.com/embed/bc-RoryRegnell?theme=dark" />
-      <img alt="bc-RoryRegnell's commit history" src="https://commit-history.com/embed/bc-RoryRegnell" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://commit-history.com/embed/RoryRegnell?theme=dark" />
+      <img alt="RoryRegnell's commit history" src="https://commit-history.com/embed/RoryRegnell" />
     </picture>
   </a>
 </div>
